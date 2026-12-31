@@ -105,11 +105,30 @@ The current test suite covers class card content, remaining seat calculation, se
 
 ## Screenshots and coursework evidence
 
-Add your own screenshots after running the application. The coursework evidence PDF must include written explanations and captioned screenshots for each required section. Capture your own folder structure, CRUD actions, validation states, protected routes, responsive views, Lighthouse reports, passing test output, GitHub commit history and deployed application. Do not submit screenshots from this README as evidence of completed deployment.
+Home page:
+![alt text](image.png)
+login page:
+![alt text](image-1.png)
+CRUD operations:
+![alt text](image-2.png)
+Bookings page:
+![alt text](image-3.png)
 
 ## Reflection
 
-Write your own 250–400 word reflection after you have tested and understood the implementation. Discuss the work you completed, challenges, what you learned, improvements you would make, AI assistance and token-storage security. Reuse the same reflection in the README and evidence PDF if appropriate.
+During the development of my IT Support Desk application, I worked on implementing an object-oriented system designed to manage support requests and agent assignments. My main focus was understanding the project requirements and applying object-oriented programming concepts to create a structured and maintainable application.
+
+The work I completed included [describe the classes, features and functionality you personally implemented]. I tested the application by [describe the tests you performed] and confirmed that [mention the actual results]. Through this process, I gained a better understanding of how different classes interact and how object-oriented principles such as inheritance, encapsulation, abstraction and polymorphism can be applied in a practical project.
+
+One of the main challenges I experienced was [describe a genuine technical challenge]. I addressed this by [explain how you investigated and resolved it]. Another challenge was understanding how skill-based routing works and how to ensure that support requests are assigned appropriately. Testing different scenarios helped me understand the importance of business rules and handling invalid requests correctly.
+
+I improved my knowledge of Java, Spring Boot, REST APIs, exception handling and unit testing. I also learned that testing individual components is important for identifying problems before they affect the complete application.
+
+If I continued developing this project, I would improve [mention realistic improvements, such as database integration, authentication, interface design or more comprehensive automated testing].
+
+I used AI assistance to [describe exactly how you used AI, such as understanding errors, learning concepts or reviewing code]. I reviewed the suggestions and tested the relevant changes rather than accepting generated code without understanding it.
+
+Finally, token-storage security is an important consideration. Authentication tokens should not be exposed in source code, committed to GitHub or stored insecurely. Sensitive credentials should be protected using appropriate environment configuration and secure storage practices. This project helped me recognise the importance of combining application functionality with security, testing and responsible development practices.
 
 ## AI-use declaration
 
